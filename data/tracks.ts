@@ -198,7 +198,7 @@ export const tracks: Track[] = [
       amazonMusic: "https://music.amazon.com.br/tracks/B0HR4KVRWY",
       tidal: "https://tidal.com/track/577498605",
       tiktok: "https://www.tiktok.com/music/Meu-Ourinho-Branco-7706353376024709121",
-      instagram: "https://www.instagram.com/reels/audio/28806506852361590",
+      instagram: "https://www.instagram.com/reels/audio/1700072555034083",
     },
   },
   {
