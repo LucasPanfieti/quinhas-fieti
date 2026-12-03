@@ -186,9 +186,20 @@ export const tracks: Track[] = [
     genre: "pop",
     cover: "/covers/meu-ourinho-branco-pop-version-v2.webp",
     releaseDate: "2026-12-03",
+    youtubeId: "qbMf0R49iog",
     preview: "/previews/meu-ourinho-branco-pop-version.mp3",
     accentColor: "#d4a017",
-    platforms: emptyPlatforms(),
+    platforms: {
+      ...platforms("qbMf0R49iog"),
+      spotify: "https://open.spotify.com/track/0gv3qPxrgBoo4whyRQvIwk",
+      appleMusic:
+        "https://music.apple.com/br/album/meu-ourinho-branco/6832797697?i=6832797698",
+      deezer: "https://www.deezer.com/track/4403862351",
+      amazonMusic: "https://music.amazon.com.br/tracks/B0HR4KVRWY",
+      tidal: "https://tidal.com/track/577498605",
+      tiktok: "https://www.tiktok.com/music/Meu-Ourinho-Branco-7706353376024709121",
+      instagram: "https://www.instagram.com/reels/audio/28806506852361590",
+    },
   },
   {
     id: "nao-sai-da-minha-cabeca",
