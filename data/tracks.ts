@@ -317,7 +317,16 @@ export const tracks: Track[] = [
     youtubeId: "m_q1LoRQgYA",
     preview: "/previews/mais-tempo-pop-version.mp3",
     accentColor: "#50C43C",
-    platforms: platforms("m_q1LoRQgYA"),
+    platforms: {
+      ...platforms("m_q1LoRQgYA"),
+      spotify: "https://open.spotify.com/track/3oHzAgxXHd2QoYl6qkT5yE",
+      appleMusic:
+        "https://music.apple.com/br/album/mais-tempo/6835262500?i=6835262501",
+      deezer: "https://www.deezer.com/track/4416099141",
+      amazonMusic: "https://music.amazon.com.br/tracks/B0HRT9LBXL",
+      tidal: "https://tidal.com/track/579402179",
+      instagram: "https://www.instagram.com/reels/audio/1856882015306321",
+    },
   },
   {
     id: "o-que-e-amar",
