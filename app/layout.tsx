@@ -24,6 +24,12 @@ export const metadata: Metadata = {
   description: `Página oficial de Quinhas Fieti — ${genreBlurb} e lançamentos com links para ouvir nas plataformas.`,
   alternates: {
     canonical: "/",
+    types: {
+      "text/markdown": [
+        { url: "/index.md", title: "Markdown" },
+        { url: "/llms.txt", title: "llms.txt" },
+      ],
+    },
   },
   openGraph: {
     title: "Quinhas Fieti",
@@ -53,6 +59,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="pt-BR"
       className={`${bebas.variable} ${outfit.variable} h-full antialiased`}
     >
+      <head>
+        <link rel="describedby" href="/llms.txt" type="text/markdown" />
+        <link rel="alternate" type="text/markdown" href="/index.md" />
+      </head>
       <body className="relative min-h-full bg-bg font-sans text-white">
         {children}
         <div className="grain" aria-hidden="true" />
