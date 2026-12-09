@@ -9,25 +9,25 @@ O site é a fonte canônica de capas, datas (fuso America/Sao_Paulo), versões d
 ### Como usar este arquivo
 
 - Leia os markdowns linkados abaixo em vez de scrapar o HTML (SPA com JavaScript).
-- Datas de lançamento e status “em breve” mudam com o calendário; confira `catalog.md` e a seção Agenda no site.
+- Datas de lançamento e status “em breve” mudam com o calendário; confira o catálogo e a seção Agenda no site.
 - Prefira os links de plataforma do catálogo/site; redes sociais apontam para o perfil do artista, não para faixas individuais.
 
 ## Conteúdo LLM-friendly
 
 Resumos em Markdown estático para agentes.
 
-- [Visão geral](index.md): quem é Quinhas Fieti, o que o site faz e como navegar
-- [Catálogo](catalog.md): faixas, gêneros, versões, datas e playlists
+- [Visão geral](https://quinhas-fieti.vercel.app/index.md): quem é Quinhas Fieti, o que o site faz e como navegar
+- [Catálogo](https://quinhas-fieti.vercel.app/catalog.md): faixas, gêneros, versões, datas e playlists
 
 ## Site
 
 Âncoras da página oficial (HTML; use os `.md` acima para contexto limpo).
 
-- [Início / Hero](/): últimos drops e destaque
-- [Discografia](/#musicas): carrosséis por gênero (trap, pop, pagode)
-- [Agenda](/#agenda): calendário de lançamentos
-- [Playlists](/#playlists): Quinha's Sounds + listas por gênero (Spotify e YouTube)
-- [Sobre](/#sobre): bio e e-mail
+- [Início / Hero](https://quinhas-fieti.vercel.app/): últimos drops e destaque
+- [Discografia](https://quinhas-fieti.vercel.app/#musicas): carrosséis por gênero (trap, pop, pagode)
+- [Agenda](https://quinhas-fieti.vercel.app/#agenda): calendário de lançamentos
+- [Playlists](https://quinhas-fieti.vercel.app/#playlists): Quinha's Sounds + listas por gênero (Spotify e YouTube)
+- [Sobre](https://quinhas-fieti.vercel.app/#sobre): bio e e-mail
 
 ## Presença externa
 
