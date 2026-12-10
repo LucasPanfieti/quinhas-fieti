@@ -325,6 +325,7 @@ export const tracks: Track[] = [
       deezer: "https://www.deezer.com/track/4416099141",
       amazonMusic: "https://music.amazon.com.br/tracks/B0HRT9LBXL",
       tidal: "https://tidal.com/track/579402179",
+      tiktok: "https://www.tiktok.com/music/Mais-Tempo-7708573826020132870",
       instagram: "https://www.instagram.com/reels/audio/1856882015306321",
     },
   },
